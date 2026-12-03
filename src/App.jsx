@@ -206,15 +206,22 @@ export default function App() {
             <span className="tracking-wide">DISPONIBLE // DAKAR, SÉNÉGAL & MISSIONS INTERNATIONALES</span>
           </div>
 
-          {/* Photo de profil avec lueur fibre */}
-          <div className="hero-anim relative mb-6 group cursor-default">
-            <div className="w-32 h-32 md:w-36 md:h-36 rounded-full bg-gradient-to-tr from-tech-card via-signal-blue/50 to-slate-800 border-2 border-signal-blue p-1 flex items-center justify-center fiber-glow group-hover:scale-105 transition-transform duration-300">
-              <div className="w-full h-full rounded-full bg-tech-surface overflow-hidden relative">
-                <img src="/profile.png" alt="Racine FAYDIOR" className="w-full h-full object-cover object-top filter brightness-105" />
-                <div className="absolute inset-0 bg-gradient-to-t from-tech-black/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+          {/* Photo de profil agrandie avec tête centrée & animation premium sur le pourtour */}
+          <div className="hero-anim relative mb-7 group cursor-default">
+            <div className="avatar-ambient-halo"></div>
+            <div className="avatar-orbit-ring"></div>
+            <div className="relative w-40 h-40 md:w-48 md:h-48 rounded-full p-[3px] overflow-hidden fiber-glow-strong group-hover:scale-105 transition-transform duration-300">
+              <div className="avatar-beam-ring"></div>
+              <div className="w-full h-full rounded-full avatar-studio-bg overflow-hidden relative z-10">
+                <img
+                  src="/profile.png"
+                  alt="Racine FAYDIOR"
+                  className="absolute top-[4%] -left-[4%] w-[104%] max-w-none h-auto filter brightness-105 contrast-[1.03] pointer-events-none select-none"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-tech-black/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
               </div>
             </div>
-            <div className="absolute -bottom-1 -right-1 bg-signal-blue text-white p-2 rounded-full shadow-lg border border-white/20">
+            <div className="absolute bottom-1 right-1 z-20 bg-signal-blue text-white p-2.5 rounded-full shadow-lg border border-white/25">
               <RadioTower className="w-4 h-4" />
             </div>
           </div>
